@@ -1,0 +1,30 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Movie {
+  id           String   @id @default(cuid())
+  sourceId     String?  @unique
+  title        String
+  year         Int?
+  language     String?
+  genres       String
+  vibes        String?
+  overview     String?
+  whyItMatches String?
+  poster       String?
+  rating       Float?
+  votes        Int?
+  searchText   String
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@index([title])
+  @@index([language])
+  @@index([year])
+}

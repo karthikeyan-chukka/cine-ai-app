@@ -1,0 +1,10 @@
+﻿<svg width="400" height="500" viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="400" height="500" rx="32" fill="#172554"/>
+<rect x="24" y="24" width="352" height="452" rx="24" fill="url(#g)"/>
+<text x="42" y="100" fill="#F8FAFC" font-size="40" font-family="Arial" font-weight="800">RRR</text>
+<text x="42" y="410" fill="#FDE68A" font-size="20" font-family="Arial">Action • Telugu • Rebel</text>
+<circle cx="132" cy="206" r="66" fill="#38BDF8" fill-opacity="0.24"/>
+<circle cx="272" cy="206" r="66" fill="#F59E0B" fill-opacity="0.24"/>
+<path d="M110 324C142 258 170 220 200 182C230 220 258 258 290 324" stroke="#E2E8F0" stroke-width="18" stroke-linecap="round"/>
+<defs><linearGradient id="g" x1="24" y1="24" x2="376" y2="476" gradientUnits="userSpaceOnUse"><stop stop-color="#0F172A"/><stop offset="1" stop-color="#7C2D12"/></linearGradient></defs>
+</svg>

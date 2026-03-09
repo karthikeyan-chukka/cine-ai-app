@@ -1,0 +1,10 @@
+﻿<svg width="400" height="500" viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="400" height="500" rx="32" fill="#3F0D12"/>
+<rect x="24" y="24" width="352" height="452" rx="24" fill="url(#g)"/>
+<text x="42" y="94" fill="#F8FAFC" font-size="28" font-family="Arial" font-weight="700">SUPER</text>
+<text x="42" y="128" fill="#FBCFE8" font-size="28" font-family="Arial" font-weight="700">DELUXE</text>
+<text x="42" y="410" fill="#F8FAFC" font-size="20" font-family="Arial">Bold • Tamil • Layered</text>
+<circle cx="286" cy="176" r="80" fill="#F472B6" fill-opacity="0.18"/>
+<path d="M98 334C138 286 168 234 200 184C232 234 262 286 302 334" stroke="#FCE7F3" stroke-width="18" stroke-linecap="round"/>
+<defs><linearGradient id="g" x1="24" y1="24" x2="376" y2="476" gradientUnits="userSpaceOnUse"><stop stop-color="#4C1D95"/><stop offset="1" stop-color="#7F1D1D"/></linearGradient></defs>
+</svg>

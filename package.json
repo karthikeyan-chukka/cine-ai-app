@@ -6,7 +6,14 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "start:prod": "node scripts/start-prod.mjs",
+    "lint": "eslint",
+    "db:push": "prisma db push",
+    "db:generate": "prisma generate",
+    "import:movies": "node scripts/import-imdb.mjs",
+    "enrich:posters": "node scripts/enrich-posters-tmdb.mjs",
+    "enrich:posters:tmdb": "node scripts/enrich-posters-tmdb.mjs",
+    "enrich:posters:omdb": "node scripts/enrich-posters.mjs"
   },
   "dependencies": {
     "next": "16.1.6",
@@ -14,12 +21,14 @@
     "react-dom": "19.2.3"
   },
   "devDependencies": {
+    "@prisma/client": "6.16.3",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.1.6",
+    "prisma": "6.16.3",
     "tailwindcss": "^4",
     "typescript": "^5"
   }

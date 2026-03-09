@@ -1,0 +1,9 @@
+﻿<svg width="400" height="500" viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="400" height="500" rx="32" fill="#052E16"/>
+<rect x="24" y="24" width="352" height="452" rx="24" fill="url(#g)"/>
+<text x="42" y="94" fill="#ECFCCB" font-size="30" font-family="Arial" font-weight="700">KANTARA</text>
+<text x="42" y="410" fill="#F8FAFC" font-size="20" font-family="Arial">Folklore • Kannada • Raw</text>
+<circle cx="282" cy="174" r="76" fill="#F59E0B" fill-opacity="0.18"/>
+<path d="M110 350C140 292 170 244 200 190C230 244 260 292 290 350" stroke="#BBF7D0" stroke-width="18" stroke-linecap="round"/>
+<defs><linearGradient id="g" x1="24" y1="24" x2="376" y2="476" gradientUnits="userSpaceOnUse"><stop stop-color="#14532D"/><stop offset="1" stop-color="#3F6212"/></linearGradient></defs>
+</svg>

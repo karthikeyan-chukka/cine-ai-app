@@ -1,0 +1,10 @@
+﻿<svg width="400" height="500" viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="400" height="500" rx="32" fill="#451A03"/>
+<rect x="24" y="24" width="352" height="452" rx="24" fill="url(#g)"/>
+<text x="42" y="94" fill="#FFF7ED" font-size="30" font-family="Arial" font-weight="700">MAD MAX</text>
+<text x="42" y="128" fill="#FDE68A" font-size="22" font-family="Arial">Fury Road</text>
+<text x="42" y="410" fill="#F8FAFC" font-size="20" font-family="Arial">Action • English • Fury</text>
+<circle cx="286" cy="176" r="82" fill="#FB923C" fill-opacity="0.18"/>
+<path d="M104 338C138 290 166 246 200 194C234 246 262 290 296 338" stroke="#FED7AA" stroke-width="18" stroke-linecap="round"/>
+<defs><linearGradient id="g" x1="24" y1="24" x2="376" y2="476" gradientUnits="userSpaceOnUse"><stop stop-color="#7C2D12"/><stop offset="1" stop-color="#1F2937"/></linearGradient></defs>
+</svg>

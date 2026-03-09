@@ -1,0 +1,11 @@
+﻿<svg width="400" height="500" viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="400" height="500" rx="32" fill="#172554"/>
+<rect x="24" y="24" width="352" height="452" rx="24" fill="url(#g)"/>
+<text x="42" y="94" fill="#F8FAFC" font-size="28" font-family="Arial" font-weight="700">BROCHE</text>
+<text x="42" y="128" fill="#BFDBFE" font-size="22" font-family="Arial" font-weight="700">VAREVARURA</text>
+<text x="42" y="410" fill="#F8FAFC" font-size="20" font-family="Arial">Comedy • Telugu • Smart</text>
+<circle cx="284" cy="178" r="80" fill="#60A5FA" fill-opacity="0.18"/>
+<circle cx="150" cy="214" r="48" fill="#34D399" fill-opacity="0.18"/>
+<path d="M100 340C138 292 168 248 202 194C234 236 264 288 298 340" stroke="#E0F2FE" stroke-width="18" stroke-linecap="round"/>
+<defs><linearGradient id="g" x1="24" y1="24" x2="376" y2="476" gradientUnits="userSpaceOnUse"><stop stop-color="#1D4ED8"/><stop offset="1" stop-color="#0F172A"/></linearGradient></defs>
+</svg>

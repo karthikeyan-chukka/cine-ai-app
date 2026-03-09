@@ -1,0 +1,9 @@
+﻿<svg width="400" height="500" viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="400" height="500" rx="32" fill="#172554"/>
+<rect x="24" y="24" width="352" height="452" rx="24" fill="url(#g)"/>
+<text x="42" y="106" fill="#F8FAFC" font-size="44" font-family="Arial" font-weight="800">96</text>
+<text x="42" y="410" fill="#E0F2FE" font-size="20" font-family="Arial">Romance • Tamil • Nostalgia</text>
+<circle cx="286" cy="180" r="78" fill="#7DD3FC" fill-opacity="0.18"/>
+<path d="M96 330C128 286 162 240 200 206C238 240 272 286 304 330" stroke="#E0F2FE" stroke-width="18" stroke-linecap="round"/>
+<defs><linearGradient id="g" x1="24" y1="24" x2="376" y2="476" gradientUnits="userSpaceOnUse"><stop stop-color="#1D4ED8"/><stop offset="1" stop-color="#312E81"/></linearGradient></defs>
+</svg>
